@@ -1,4 +1,4 @@
-lazy val scalaVersions = Seq("3.3.9")
+lazy val scalaVersions = Seq("3.9.0")
 
 ThisBuild / scalaVersion := scalaVersions.head
 ThisBuild / versionScheme := Some("early-semver")
