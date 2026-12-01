@@ -8,7 +8,7 @@ name := (app.projectRefs.head / name).value
 
 val V = new {
   val catsEffect = "3.7.1"
-  val catsTagless = "0.16.5"
+  val catsTagless = "0.16.6"
   val dottyCpsAsync = "0.9.23"
   val dumbo = "0.10.3"
   val fs2 = "3.14.0"
