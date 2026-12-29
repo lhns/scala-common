@@ -7,7 +7,7 @@ ThisBuild / version := (core.projectRefs.head / version).value
 name := (app.projectRefs.head / name).value
 
 val V = new {
-  val catsEffect = "3.7.1"
+  val catsEffect = "3.7.2"
   val catsTagless = "0.16.5"
   val dottyCpsAsync = "0.9.23"
   val dumbo = "0.10.3"
